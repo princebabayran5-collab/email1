@@ -1,0 +1,173 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: white;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 90%;
+  max-width: 350px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.logo {
+  width: 65px;
+  height: 45px;
+  margin-bottom: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 11px;
+  font-weight: bold;
+  color: #1a73e8;
+}
+
+h1 {
+  width: 100%;
+  font-size: 26px;
+  color: #202124;
+  margin: 0 0 10px;
+  text-align: center;
+}
+
+p {
+  width: 100%;
+  color: #777;
+  font-size: 14px;
+  margin: 0 0 25px;
+  text-align: center;
+}
+
+#username {
+  width: 100%;
+  padding: 13px;
+  border: 3px solid #1a73e8;
+  border-radius: 5px;
+  outline: none;
+  background: white;
+  font-size: 15px;
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+#username.input-error {
+  border-color: #f28b82 !important;
+}
+
+button {
+  width: 75px;
+  padding: 13px;
+  background: #1a73e8;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 15px;
+  cursor: pointer;
+  align-self: flex-end;
+  text-align: center;
+}
+
+.button-row {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#second {
+  text-align: left;
+}
+
+.logo {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+  margin-bottom: 25px;
+}
+
+#error-message {
+  color: #d93025;
+  font-size: 13px;
+  align-self: flex-start;
+  text-align: left;
+  margin-top: -10;
+}
+
+#name2 {
+  width: 100%;
+  padding: 13px;
+  border: 3px solid #1a73e8;
+  border-radius: 5px;
+  outline: none;
+  background: white;
+  font-size: 15px;
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.password-container {
+  position: relative;
+  width: 100%;
+  display: flex;
+}
+
+.password-container #name2 {
+  width: 100%;
+  box-sizing: border-box !important;
+  padding-right: 45px;
+}
+
+#toggle-button {
+  position: absolute;
+  right: 12px;
+  top: 23px;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin: 0;
+  color: #5f6368;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+}
+
+.button-row {
+  margin-top: 100px;
+}
+
+.password-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+#second-name-error {
+  color: #d93025;
+  font-size: 13px;
+  align-self: flex-start;
+  text-align: left;
+  margin-top: -10;
+}
+
+#name2.input-error,
+#name2.input-error:focus {
+  border: 3px solid #f4b4b4 !important;
+  outline: none !important;
+}
